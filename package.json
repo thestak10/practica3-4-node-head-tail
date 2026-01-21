@@ -1,0 +1,10 @@
+{
+  "name": "node-head-tail",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor Node que sirve head.html y tail.html",
+  "main": "aplicacion.js",
+  "scripts": {
+    "start": "node aplicacion.js"
+  }
+}
